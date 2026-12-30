@@ -1,1 +1,2 @@
 Hello Again!
+Checking what "git config --global core.editor "code --wait" " is about.
